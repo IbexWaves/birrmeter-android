@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_not_listening_status">አይከታተልም</string>
+    <string name="common_since_time">ከ%1$s ጀምሮ</string>
+    <string name="common_last7">ያለፉት 7 ቀናት</string>
+    <string name="common_start_session">ክፍለ ጊዜ ጀምር</string>
+    <string name="common_received">የተቀበሉት</string>
+    <string name="common_tx_from">ከ%1$s</string>
+    <string name="common_tx_to">ለ%1$s</string>
+    <string name="common_tx_meta">%1$s · ቁጥር %2$s</string>
+    <string name="common_check_balance">ቀሪ ሂሳብ ያረጋግጡ</string>
+    <string name="common_done">ተጠናቋል</string>
+    <string name="common_allow_sms_access">የSMS መዳረሻ ፍቀድ</string>
+    <string name="common_restricted_title">የተገደቡ ቅንብሮችን ፍቀድ</string>
+    <string name="common_restricted_body">አንድሮይድ የSMS መዳረሻን ከከለከለ ብቻ፡ የመተግበሪያ መረጃን ይክፈቱ፣ ⋮ ምናሌውን ይንኩ፣ ከዚያ «የተገደቡ ቅንብሮችን ፍቀድ» ይምረጡ።</string>
+    <string name="common_background_title">ከበስተጀርባ ይሰራ</string>
+    <string name="common_background_body">አንዳንድ ስልኮች ባትሪ ለመቆጠብ መተግበሪያዎችን ያቆማሉ። BirrMeter እንዲሰራ ይፍቀዱ።</string>
+    <string name="common_open_app_info">የመተግበሪያ መረጃ ክፈት</string>
+    <string name="common_allow">ፍቀድ</string>
+    <string name="common_back">ተመለስ</string>
+    <string name="common_no_sessions_title">እስካሁን ክፍለ ጊዜ የለም</string>
+    <string name="common_no_sessions_body">የተጠናቀቁ ክፍለ ጊዜዎች ከድምራቸው ጋር እዚህ ይታያሉ።</string>
+    <string name="common_undo_session_removed">ክፍለ ጊዜው ተወግዷል</string>
+    <string name="common_undo">ቀልብስ</string>
+    <plurals name="common_fares">
+        <item quantity="one">%d ታሪፍ</item>
+        <item quantity="other">%d ታሪፍ</item>
+    </plurals>
+    <plurals name="common_sessions">
+        <item quantity="one">%d ክፍለ ጊዜ</item>
+        <item quantity="other">%d ክፍለ ጊዜዎች</item>
+    </plurals>
+    <string name="common_open_transaction">የግብይት ገጽ ክፈት</string>
+    <string name="common_cd_share">ማጠቃለያ አጋራ</string>
+
+    <!-- Home -->
+    <string name="home_listening">በመከታተል ላይ</string>
+    <string name="home_ready">ዝግጁ</string>
+    <string name="home_history">ታሪክ</string>
+    <string name="home_settings">ቅንብሮች</string>
+    <string name="home_err_body">የSMS መዳረሻ እስኪፈቀድ ክፍያዎች ሊታለፉ ይችላሉ።</string>
+    <string name="home_fix_now">አሁን አስተካክል</string>
+    <string name="home_last_session">የመጨረሻ ክፍለ ጊዜ · %1$s</string>
+    <string name="home_press_start">ከመጀመሪያው ታሪፍ በፊት ጀምርን ይጫኑ</string>
+    <string name="home_paid_out_count">የተከፈለ · %1$d</string>
+    <string name="home_balance_unknown">ቀሪ ሂሳብ አይታወቅም</string>
+    <string name="home_balance_value">ቀሪ ሂሳብ %1$s ETB</string>
+    <string name="home_balance_hidden">ቀሪ ሂሳብ ••••••</string>
+    <string name="home_cd_show_balance">ቀሪ ሂሳብ አሳይ</string>
+    <string name="home_cd_hide_balance">ቀሪ ሂሳብ ደብቅ</string>
+    <string name="home_payments">ክፍያዎች</string>
+    <string name="home_hold_edit">ለማረም ክፍያ ተጭነው ይያዙ</string>
+    <string name="home_waiting_first">የመጀመሪያውን ክፍያ በመጠበቅ ላይ</string>
+    <string name="home_hold_finish">ለማጠናቀቅ ተጭነው ይያዙ</string>
+    <string name="home_cd_sound_on">ድምጽ በርቷል</string>
+    <string name="home_cd_sound_off">ድምጽ ጠፍቷል</string>
+    <string name="home_cd_awake_on">ማያው ክፍት ይቆያል</string>
+    <string name="home_cd_awake_off">ማያው ሊጠፋ ይችላል</string>
+    <string name="home_toast_sub">ከ%1$s · አሁን</string>
+    <string name="home_show">አሳይ</string>
+    <string name="home_empty_not_saved">ምንም ክፍያ ስላልነበረ ክፍለ ጊዜው አልተቀመጠም።</string>
+    <string name="home_still_title">አሁንም እየነዱ ነው?</string>
+    <string name="home_still_body">ይህ ክፍለ ጊዜ ለ%1$s ሲሰራ ቆይቷል። ማብቃት ከረሱ አሁን ያብቁት፤ በመጨረሻው ክፍያ ላይ ያበቃል።</string>
+    <string name="home_still_yes">አዎ፣ እየነዳሁ ነው</string>
+    <string name="home_still_end">ለማብቃት ተጭነው ይያዙ</string>
+
+    <!-- Session screen -->
+    <string name="session_active">ንቁ ክፍለ ጊዜ</string>
+    <string name="session_paid_out">የተከፈለ</string>
+    <string name="session_hint_select">ዝርዝር ለማየት ክፍያ ይንኩ። ለመምረጥ ተጭነው ይያዙ።</string>
+    <string name="session_selected">%1$d ተመርጧል</string>
+    <string name="session_this_newer">ይህ እና አዲሶቹ</string>
+    <string name="session_this_older">ይህ እና የቆዩት</string>
+    <string name="session_all">ሁሉም</string>
+    <string name="session_move_to">ወደ… አንቀሳቅስ</string>
+    <string name="session_split_here">እዚህ ክፈል</string>
+    <string name="session_exclude">ከድምር አውጣ</string>
+    <string name="session_include">አካትት</string>
+    <string name="session_remove">አስወግድ…</string>
+    <string name="session_merge">አዋህድ…</string>
+    <string name="session_delete_session">ክፍለ ጊዜ ሰርዝ</string>
+    <string name="session_include_earlier_btn">ቀደምት ክፍያዎችን አካትት</string>
+    <string name="session_msg_excluded">ከድምር ወጥቷል</string>
+    <string name="session_msg_included">በድምር ተካቷል</string>
+    <string name="session_msg_moved_new">ወደ አዲስ ክፍለ ጊዜ ተንቀሳቅሷል</string>
+    <string name="session_msg_moved_active">ወደ ንቁ ክፍለ ጊዜ ተንቀሳቅሷል</string>
+    <string name="session_msg_moved_to">ወደ %1$s ተንቀሳቅሷል</string>
+    <string name="session_msg_split">ክፍለ ጊዜው ተከፍሏል</string>
+    <string name="session_msg_merged">ክፍለ ጊዜዎች ተዋህደዋል</string>
+    <string name="session_msg_removed">ክፍያዎች ተወግደዋል</string>
+    <string name="session_msg_none">አዲስ ክፍያ አልተገኘም።</string>
+    <string name="session_split_title">ክፍለ ጊዜውን እዚህ ክፈል</string>
+    <string name="session_opt_newer">ይህ እና አዲሶቹ → አዲስ ክፍለ ጊዜ</string>
+    <string name="session_opt_older">ይህ እና የቆዩት → አዲስ ክፍለ ጊዜ</string>
+    <string name="session_new_session">አዲስ ክፍለ ጊዜ</string>
+    <string name="session_new_session_sub">ከእነዚህ ክፍያዎች ክፍለ ጊዜ ፍጠር</string>
+    <string name="session_stays">የሚቀረው</string>
+    <string name="session_undo_hint">ድምሮች ወዲያው ይዘምናሉ። ለጥቂት ሰከንዶች መቀልበስ ይችላሉ።</string>
+    <string name="session_cancel">ሰርዝ</string>
+    <string name="session_split">ክፈል</string>
+    <string name="session_merge_title">ይህን ክፍለ ጊዜ ወደ… አዋህድ</string>
+    <string name="session_merge_body">ክፍያዎቹ ይሸጋገራሉ፣ ይህ ክፍለ ጊዜም ይወገዳል። ለጥቂት ሰከንዶች መቀልበስ ይችላሉ።</string>
+    <string name="session_merge_none">ለማዋሃድ ሌላ የተጠናቀቀ ክፍለ ጊዜ የለም።</string>
+    <string name="session_remove_body">ከዚህ ክፍለ ጊዜ ይጠፋሉ፣ ከመልዕክቶችዎም አይመለሱም። መዝገቡን ለማቆየት ግን ከድምር ለማውጣት «ከድምር አውጣ»ን ይጠቀሙ።</string>
+    <string name="session_remove_btn">አስወግድ</string>
+    <string name="session_earlier_body">ከመረጡት ሰዓት ጀምሮ ከ127 የመጡ መልዕክቶችን ይጨምራል። በሌላ ክፍለ ጊዜ ያሉ ክፍያዎች ይዘለላሉ።</string>
+    <string name="session_start_today">የዛሬ መጀመሪያ</string>
+    <string name="session_from">ከ%1$s</string>
+    <string name="session_hours_ago">ከ%1$d ሰዓት በፊት</string>
+    <string name="session_fewer">ያነሱ ሰዓታት</string>
+    <string name="session_more">ተጨማሪ ሰዓታት</string>
+    <plurals name="session_payments_n">
+        <item quantity="one">%d ክፍያ</item>
+        <item quantity="other">%d ክፍያዎች</item>
+    </plurals>
+    <plurals name="session_move_title">
+        <item quantity="one">%d ክፍያ ወደ… አንቀሳቅስ</item>
+        <item quantity="other">%d ክፍያዎችን ወደ… አንቀሳቅስ</item>
+    </plurals>
+    <plurals name="session_remove_title">
+        <item quantity="one">%d ክፍያ ይወገድ?</item>
+        <item quantity="other">%d ክፍያዎች ይወገዱ?</item>
+    </plurals>
+    <plurals name="session_added_payments">
+        <item quantity="one">%d ክፍያ ታክሏል</item>
+        <item quantity="other">%d ክፍያዎች ታክለዋል</item>
+    </plurals>
+    <string name="session_pay_details_title">የክፍያ ዝርዝር</string>
+    <string name="session_pay_amount">መጠን</string>
+    <string name="session_pay_fee">የአገልግሎት ክፍያ</string>
+    <string name="session_pay_vat">ተ.እ.ታ</string>
+    <string name="session_pay_total">ጠቅላላ</string>
+    <string name="session_pay_balance">ከክፍያው በኋላ ያለ ቀሪ ሂሳብ</string>
+    <string name="session_pay_time">የደረሰበት ጊዜ</string>
+    <string name="session_pay_ref">ማጣቀሻ ቁጥር</string>
+    <string name="session_open_transaction_sub">የዚህን ግብይት የቴሌብር ገጽ በአሳሽዎ ይከፍታል።</string>
+    <string name="session_share_title">BirrMeter · %1$s</string>
+    <string name="session_share_chooser">የክፍለ ጊዜ ማጠቃለያ አጋራ</string>
+
+    <!-- Passenger screen -->
+    <string name="passenger_payment_received">ክፍያ ተቀብለዋል</string>
+    <string name="passenger_balance_matches">ቀሪ ሂሳብ ይዛመዳል</string>
+
+    <!-- History -->
+    <string name="history_title">ታሪክ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ቅንብሮች</string>
+    <string name="settings_sound">ድምጽ እና ንዝረት</string>
+    <string name="settings_sound_sub">ክፍያ ሲደርስ ደወል ይሰማል</string>
+    <string name="settings_awake">ማያ ክፍት ይሁን</string>
+    <string name="settings_awake_sub">መተግበሪያው ክፍት ሲሆን</string>
+    <string name="settings_hide">ቀሪ ሂሳብ በነባሪ ደብቅ</string>
+    <string name="settings_hide_sub">በአንድ ንክኪ አሳይ</string>
+    <string name="settings_auto">የተሳፋሪ ማያ ክፈት</string>
+    <string name="settings_auto_sub">ክፍያ በደረሰ ቁጥር በራስ-ሰር</string>
+    <string name="settings_theme">ገጽታ</string>
+    <string name="settings_theme_auto">አውቶማቲክ</string>
+    <string name="settings_theme_dark">ጨለማ</string>
+    <string name="settings_theme_light">ብርሃን</string>
+    <string name="settings_theme_hint">በቀን ሰዓት መሰረት ይቀያየራል</string>
+    <string name="settings_language">ቋንቋ</string>
+    <string name="settings_lang_auto">አውቶማቲክ</string>
+    <string name="settings_about_text">BirrMeter %1$s · ራሱን የቻለ መተግበሪያ፣ በኢትዮ ቴሌኮም የተሰራ ወይም ከኢትዮ ቴሌኮም ጋር የተገናኘ አይደለም · መረጃዎ በዚህ ስልክ ላይ ይቆያል</string>
+    <string name="settings_mask">የማጣቀሻ ቁጥሮችን በከፊል ደብቅ</string>
+    <string name="settings_mask_sub">በዝርዝር ውስጥ DAB••••3E4 ያሳያል</string>
+    <string name="settings_update">ዝመናዎችን ፈትሽ</string>
+    <string name="settings_update_sub">የBirrMeterን ድረ-ገጽ በአሳሽዎ ይከፍታል</string>
+    <string name="settings_report">ችግር ሪፖርት አድርግ</string>
+    <string name="settings_report_sub">በአሳሽዎ የGitHub ቅጽ ይከፍታል። የሚልኩት ለሁሉም ይታያል።</string>
+    <string name="settings_chime">የክፍያ ድምፅ</string>
+    <string name="settings_chime_hint">ድምፅ ለመምረጥ ይንኩት። የማጫወቻ ቁልፉ ሳይመርጡ ለመስማት ያስችላል።</string>
+    <string name="settings_cd_play_sound">%1$s አጫውት</string>
+
+    <!-- Payment sounds -->
+    <string name="sound_marimba_bell">ማሪምባ ደወል</string>
+    <string name="sound_bells">ደወሎች</string>
+    <string name="sound_marimba">ማሪምባ</string>
+    <string name="sound_marimba_high">ከፍተኛ ማሪምባ</string>
+    <string name="sound_shimmer">ብልጭልጭ</string>
+    <string name="sound_kalimba">ካሊምባ</string>
+
+    <!-- First run -->
+    <string name="firstrun_continue_label">ቀጥል</string>
+    <string name="firstrun_sms_title">BirrMeter የቴሌብር መልዕክቶችዎን እንዲያነብ ይፍቀዱ</string>
+    <string name="firstrun_sms_body">ከ127 የሚመጡ መልዕክቶችን ብቻ ያነባል፣ ክፍለ ጊዜ በሚካሄድበት ጊዜ ክፍያዎችዎን ይደምራል።</string>
+    <string name="firstrun_assure1_t">ምንም ነገር ከስልክዎ አይወጣም።</string>
+    <string name="firstrun_assure1_b">BirrMeter ከኢንተርኔት ጋር አይገናኝም።</string>
+    <string name="firstrun_assure2_t">ስሞችና ቁጥሮች እዚህ ይቆያሉ።</string>
+    <string name="firstrun_assure2_b">መለያ የለም፣ ክትትል የለም።</string>
+    <string name="firstrun_assure3_t">ክፍት ምንጭ።</string>
+    <string name="firstrun_assure3_b">ማንም ኮዱን መመርመር ይችላል።</string>
+    <string name="firstrun_not_now">አሁን አይሆንም</string>
+    <string name="firstrun_keep_running_title">BirrMeter መስራቱን እንዲቀጥል ያድርጉ</string>
+    <string name="firstrun_keep_running_body">አንዳንድ ስልኮች መተግበሪያዎችን ያግዳሉ ወይም ያቆማሉ። እነዚህ ፍተሻዎች ምንም ክፍያ እንዳይታለፍ ያረጋግጣሉ።</string>
+    <string name="firstrun_finish_setup">ዝግጅቱን ጨርስ</string>
+
+    <!-- Setup -->
+    <string name="setup_listening_check">የመከታተል ፍተሻ</string>
+    <string name="setup_two_steps">ሁለት ደረጃዎች አሁንም ያስፈልጋሉ።</string>
+    <string name="setup_step_n">%1$d. %2$s</string>
+    <string name="setup_step1_title">የቴሌብር መልዕክቶችን ማንበብ</string>
+    <string name="setup_step1_desc">ከ127 የሚመጡ ክፍያዎችን ለማየት የSMS ፈቃድ።</string>
+    <string name="setup_allowed">ተፈቅዷል</string>
+    <string name="setup_needs_action">እርምጃ ያስፈልጋል</string>
+    <string name="setup_check_again">እንደገና ፈትሽ</string>
+</resources>

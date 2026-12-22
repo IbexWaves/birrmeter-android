@@ -1,0 +1,35 @@
+name: Report a problem
+description: Something in BirrMeter does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste real names, phone numbers or full transaction messages here. This page is public.
+  - type: dropdown
+    id: about
+    attributes:
+      label: What is it about
+      options: [The app, The website, A translation]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: For a problem with the app. The app fills this in when you open this form from Settings. Otherwise it is at the bottom of Settings.
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+  - type: input
+    id: device
+    attributes:
+      label: Phone
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true

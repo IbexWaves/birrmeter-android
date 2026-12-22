@@ -1,0 +1,40 @@
+name: Send an SMS sample
+description: A telebirr message the app does not read correctly, or a message type the app does not support.
+labels: ["sms-sample"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. The anonymizer on the website changes the names, numbers and amounts for you: https://ibexwaves.github.io/birrmeter/anonymize.html
+
+        If you do it by hand, before you paste a message:
+        - Replace every name with a made-up full name (for example Abebe Bekele).
+        - Replace phone numbers with the same shape, for example 2519****0000.
+        - Change the amounts, the balance and the transaction number to made-up values of the same format.
+        - Leave everything else as it is, including spaces and line breaks.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Message language
+      options: [English, Amharic, Afaan Oromo, Tigrigna, Af-Somali]
+    validations:
+      required: true
+  - type: input
+    id: sender
+    attributes:
+      label: Sender shown on the phone
+      description: For example 127.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of message is it
+      options: [Received from a person, Sent to a person, Paid a merchant, Bank to telebirr, Airtime, Bill payment, Refund or reversal, Agent cash in or out, Promotion, Something else]
+  - type: textarea
+    id: message
+    attributes:
+      label: The message
+      render: text
+    validations:
+      required: true

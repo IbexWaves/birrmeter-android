@@ -1,0 +1,158 @@
+{
+ "positive": [
+  {
+   "name": "sample1",
+   "sender": "127",
+   "body": "Dear Abebe Bekele \nYou have received ETB 250.00 from Meron Tadesse(2519****4417)  on 15/03/2026 10:20:30. Your transaction number is DAB1C2D3E4. Your current E-Money Account balance is ETB 1,318.40.\nThank you for using telebirr\nEthio telecom",
+   "expect": {
+    "direction": "CREDIT",
+    "amountCents": 25000,
+    "feeVatCents": 0,
+    "balanceCents": 131840,
+    "txId": "DAB1C2D3E4"
+   }
+  },
+  {
+   "name": "sample2",
+   "sender": "127",
+   "body": "Dear Abebe Bekele,\nYou have received  ETB 2,000.00 by transaction number DFA3B4C5D6 on 2026-02-10 09:15:42 from Wegagen Bank SC to your telebirr Account 251911000111 - Abebe Bekele Girma. Your current balance is ETB 2,512.75.\nThank you for using telebirr\nEthio telecom",
+   "expect": {
+    "direction": "CREDIT",
+    "amountCents": 200000,
+    "feeVatCents": 0,
+    "balanceCents": 251275,
+    "txId": "DFA3B4C5D6"
+   }
+  },
+  {
+   "name": "sample3",
+   "sender": "127",
+   "body": "Dear Abebe Bekele\nYou have paid ETB 1,200.00 for service Fee to 500100 - SAMPLE TRANSPORT SHARE COMPANY on 05/04/2026 14:30:10.Your transaction number is  DFB4C5D6E7. The service fee is  ETB 6.00 and  15% VAT on the service fee is ETB 0.90.  Your current balance is ETB 310.25. \nTo download your payment information please click this link: https://transactioninfo.ethiotelecom.et/receipt/DFB4C5D6E7\nThank you for using telebirr\nEthio telecom",
+   "expect": {
+    "direction": "DEBIT",
+    "amountCents": 120000,
+    "feeVatCents": 690,
+    "balanceCents": 31025,
+    "txId": "DFB4C5D6E7"
+   }
+  },
+  {
+   "name": "sample4",
+   "sender": "127",
+   "body": "Dear Abebe Bekele \nYou have transferred ETB 400.00 to Dawit Mekonnen (2519****2828) on 20/01/2026 08:05:12. Your transaction number is DEC5D6E7F8. The service fee is  ETB 3.00 and  15% VAT on the service fee is ETB 0.45. Your current E-Money Account  balance is ETB 612.80. To download your payment information please click this link: https://transactioninfo.ethiotelecom.et/receipt/DEC5D6E7F8\n\nThank you for using telebirr\nEthio telecom",
+   "expect": {
+    "direction": "DEBIT",
+    "amountCents": 40000,
+    "feeVatCents": 345,
+    "balanceCents": 61280,
+    "txId": "DEC5D6E7F8"
+   }
+  },
+  {
+   "name": "sample5",
+   "sender": "127",
+   "body": "ውድ Abebe Bekele\nወደ Hanna Girma(2519****3636) 150.00 ብር በ 12/02/2026 18:40:05  ልከዋል። የሂሳብ እንቅስቃሴ ቁጥርዎ DKF6E7F8G9 ነዉ። የአገልግሎት ክፍያው 1.30 ብር ፤ የአገልግሎት ክፍያው 15% VAT 0.20 ብር ነዉ።  አሁን ያለዎት ቀሪ ሂሳብ 1,842.30 ብር ነው። የክፍያ መረጃዎን ለማግኘት ማስፈንጠርያውን ይጫኑ፡ https://transactioninfo.ethiotelecom.et/receipt/DKF6E7F8G9\nበቴሌብር ስለተገለገሉ እናመሰግናለን \nኢትዮ ቴሌኮም",
+   "expect": {
+    "direction": "DEBIT",
+    "amountCents": 15000,
+    "feeVatCents": 150,
+    "balanceCents": 184230,
+    "txId": "DKF6E7F8G9"
+   }
+  },
+  {
+   "name": "sample6",
+   "sender": "127",
+   "body": "ውድ Abebe Bekele\nየ 50.00 ብር  አየር ሰዓት ለ 911222333 በ 03/03/2026 07:20:15 ሞልተዋል፡፡ የሂሳብ እንቅስቃሴ ቁጥርዎ DKG7F8G9H0 ነው፡፡ አሁን ያለዎት ቀሪ ሂሳብ 1,992.30 ብር ነው። የክፍያ መረጃዎን ለማውረድ እባክዎ ይህን ሊንክ ይጫኑ: https://transactioninfo.ethiotelecom.et/receipt/DKG7F8G9H0\n\nቴሌብርን በተመለከተ እገዛ ወይም ተጨማሪ መረጃ ካስፈለገዎ  \nአጭር የጽሁፍ መልዕክት ወደ 126 ይላኩ \nበቴሌግራም ቻናላችን ፡ https://t.me/telebirr ወይም\nበፌስቡክ ገፃችን : https://www.facebook.com/telebirr ያግኙን፡፡\nእንዲሁም ድረ ገጻችን፡ https://www.ethiotelecom.et/telebirr/ ይጎብኙ፡፡\nቴሌብርን ስለተጠቀሙ እናመሰግናለን\nኢትዮ ቴሌኮም",
+   "expect": {
+    "direction": "DEBIT",
+    "amountCents": 5000,
+    "feeVatCents": 0,
+    "balanceCents": 199230,
+    "txId": "DKG7F8G9H0"
+   }
+  },
+  {
+   "name": "sample7",
+   "sender": "127",
+   "body": "ውድ Abebe Bekele\nበግብይት ቁጥር  DKH8G9H0I1 በ2026-01-25 13:10:30,  3,000.00 ብር ከ Commercial Bank of Ethiopia ወደ ቴሌብር አካውንትዎ 251911000222 - Hanna Girma Tadesse ተላልፏል፡፡ አሁን ያሎት ቀሪ ሂሳብ  4,150.60 ብር ነው፡፡ \nበቴሌብር ስለተገለገሉ እናመሰግናለን፡፡\nኢትዮ-ቴሌኮም",
+   "expect": {
+    "direction": "CREDIT",
+    "amountCents": 300000,
+    "feeVatCents": 0,
+    "balanceCents": 415060,
+    "txId": "DKH8G9H0I1"
+   }
+  },
+  {
+   "name": "sample8",
+   "sender": "127",
+   "body": "ውድ Abebe Bekele \nከ Samuel Kebede(2519****7070) 80.00 ብር በ 18/02/2026 11:18:10 ተቀብለዋል፡፡ የሂሳብ እንቅስቃሴ ቁጥርዎ DKJ9H0I1J2 ነዉ፡፡ አሁን ያለዎት ቀሪ ሂሳብ  940.55 ብር ነዉ፡፡ \nበቴሌብር ስለተገለገሉ እናመሰግናለን \nኢትዮ ቴሌኮም",
+   "expect": {
+    "direction": "CREDIT",
+    "amountCents": 8000,
+    "feeVatCents": 0,
+    "balanceCents": 94055,
+    "txId": "DKJ9H0I1J2"
+   }
+  },
+  {
+   "name": "sample9",
+   "sender": "127",
+   "body": "ውድ Abebe Bekele\nለ 00001234567 450.50 ብር የቴሌኮም ቢል ክፍያ በ  08/01/2026 12:54:10 ፈፅመዋል፡፡ የሂሳብ እንቅስቃሴ ቁጥርዎ DKK0I1J2K3 ነዉ፡፡ አሁን ያለዎት ቀሪ ሂሳብ 1,520.00 ብር ነዉ፡፡ የክፍያ መረጃዎን ለማግኘት ማስፈንጠርያውን ይጫኑ፡ https://transactioninfo.ethiotelecom.et/receipt/DKK0I1J2K3\n\nበቴሌብር ስለተገለገሉ እናመሰግናለን \nኢትዮ ቴሌኮም",
+   "expect": {
+    "direction": "DEBIT",
+    "amountCents": 45050,
+    "feeVatCents": 0,
+    "balanceCents": 152000,
+    "txId": "DKK0I1J2K3"
+   }
+  },
+  {
+   "name": "sample10",
+   "sender": "127",
+   "body": "Kabajamoo Abebe Bekele\nGadisa Tolera irraa Qarshii 120.00 gaafa guyyaa 11/04/2026 16:22:10 isiniif ergamee jira. Lakkoofsi sochii maallaqaa keessan DJL1J2K3L4' dha. Hafteen herregaa amma qabdan Qarshii 260.40 dha.\nteeleebirrii waan fayyadamtaniif galatoomaa\nItiyoo telekoom",
+   "expect": {
+    "direction": "CREDIT",
+    "amountCents": 12000,
+    "feeVatCents": 0,
+    "balanceCents": 26040,
+    "txId": "DJL1J2K3L4"
+   }
+  },
+  {
+   "name": "sample11",
+   "sender": "127",
+   "body": "Kabajamoo Abebe Bekele\nGara Lensa Daba(2519****9090)tti  Qarshii 200.00 gaafa guyyaa 14/05/2026 09:30:45  ergitanii jirtu. Lakkoofsi sochii maallaqaa keessan DEM2K3L4M5' dha. Kaffaltiin tajaajilla(VAT 15% dabalatee) Qarshii 1.50 dha. Hafteen herregaa amma qabdan Qarshii 480.20 dha. Odeeffannoo kaffaltii keessanii buufachuuf link kana tuqaa: https://transactioninfo.ethiotelecom.et/receipt/DEM2K3L4M5\nteeleebirrii waan fayyadamtaniif galatoomaa\nItiyoo telekoom",
+   "expect": {
+    "direction": "DEBIT",
+    "amountCents": 20000,
+    "feeVatCents": 150,
+    "balanceCents": 48020,
+    "txId": "DEM2K3L4M5"
+   }
+  }
+ ],
+ "negative": [
+  {
+   "name": "negative1",
+   "sender": "telebirr",
+   "body": "በቴሌብር ሲከፍሉ ስልክ ማሳየት ቀረ!\n\nበቴሌብር ክፍያ ለሚቀበሉ ነጋዴዎች እና አገልግሎት ሰጪዎች ክፍያ ሲቀበሉ እስከ 30 የሚደርሱ ሰራተኞቻቸውን በሽያጭ ማዕከሎቻችን በማስመዝገብ ... ኢትዮ ቴሌኮም"
+  },
+  {
+   "name": "negative2",
+   "sender": "127",
+   "body": "በቴሌብር ሲከፍሉ ስልክ ማሳየት ቀረ!\n\nበቴሌብር ክፍያ ለሚቀበሉ ነጋዴዎች እና አገልግሎት ሰጪዎች ክፍያ ሲቀበሉ እስከ 30 የሚደርሱ ሰራተኞቻቸውን በሽያጭ ማዕከሎቻችን በማስመዝገብ ... ኢትዮ ቴሌኮም"
+  },
+  {
+   "name": "negative3",
+   "sender": "telebirr",
+   "body": "Dear Abebe Bekele \nYou have received ETB 250.00 from Meron Tadesse(2519****4417)  on 15/03/2026 10:20:30. Your transaction number is DAB1C2D3E4. Your current E-Money Account balance is ETB 1,318.40.\nThank you for using telebirr\nEthio telecom"
+  },
+  {
+   "name": "negative4",
+   "sender": "+251911000000",
+   "body": "ውድ Abebe Bekele \nከ Samuel Kebede(2519****7070) 80.00 ብር በ 18/02/2026 11:18:10 ተቀብለዋል፡፡ የሂሳብ እንቅስቃሴ ቁጥርዎ DKJ9H0I1J2 ነዉ፡፡ አሁን ያለዎት ቀሪ ሂሳብ  940.55 ብር ነዉ፡፡ \nበቴሌብር ስለተገለገሉ እናመሰግናለን \nኢትዮ ቴሌኮም"
+  }
+ ]
+}

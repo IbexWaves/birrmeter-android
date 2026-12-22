@@ -1,0 +1,179 @@
+{
+ "version": 1,
+ "allowedSenders": [
+  "127"
+ ],
+ "normalize": [
+  [
+   "፡፡",
+   "."
+  ],
+  [
+   "።",
+   "."
+  ],
+  [
+   "፤",
+   ";"
+  ],
+  [
+   "፡",
+   ":"
+  ],
+  [
+   "ዉ",
+   "ው"
+  ]
+ ],
+ "languages": [
+  {
+   "id": "en",
+   "txId": "transaction number(?: is)? ([A-Z0-9]{10})",
+   "balance": "balance is ETB ([\\d,]+\\.\\d{2})",
+   "fee": "service fee is ETB ([\\d,]+\\.\\d{2})",
+   "vat": "VAT on the service fee is ETB ([\\d,]+\\.\\d{2})",
+   "templates": [
+    {
+     "id": "en_p2p_received",
+     "type": "P2P_RECEIVED",
+     "direction": "CREDIT",
+     "regex": "You have received ETB ([\\d,]+\\.\\d{2}) from (.+?)\\(",
+     "groups": {
+      "amount": 1,
+      "party": 2
+     },
+     "example": "You have received ETB 250.00 from Meron Tadesse("
+    },
+    {
+     "id": "en_bank_received",
+     "type": "BANK_RECEIVED",
+     "direction": "CREDIT",
+     "regex": "You have received ETB ([\\d,]+\\.\\d{2}) by transaction number .*? from (.+?) to your telebirr",
+     "groups": {
+      "amount": 1,
+      "party": 2
+     },
+     "example": "You have received ETB 2,000.00 by transaction number DFA3B4C5D6 on 2026-02-10 09:15:42 from Wegagen Bank SC to your telebirr"
+    },
+    {
+     "id": "en_merchant_paid",
+     "type": "MERCHANT_PAID",
+     "direction": "DEBIT",
+     "regex": "You have paid ETB ([\\d,]+\\.\\d{2}) for .*? to \\d+ - (.+?) on ",
+     "groups": {
+      "amount": 1,
+      "party": 2
+     },
+     "example": "You have paid ETB 1,200.00 for service Fee to 500100 - SAMPLE TRANSPORT SHARE COMPANY on "
+    },
+    {
+     "id": "en_p2p_sent",
+     "type": "P2P_SENT",
+     "direction": "DEBIT",
+     "regex": "You have transferred ETB ([\\d,]+\\.\\d{2}) to (.+?)\\(",
+     "groups": {
+      "amount": 1,
+      "party": 2
+     },
+     "example": "You have transferred ETB 400.00 to Dawit Mekonnen ("
+    }
+   ]
+  },
+  {
+   "id": "am",
+   "txId": "ቁጥር(?:ዎ)? ([A-Z0-9]{10})",
+   "balance": "ቀሪ ሂሳብ ([\\d,]+\\.\\d{2}) ብር",
+   "fee": "የአገልግሎት ክፍያው ([\\d,]+\\.\\d{2}) ብር",
+   "vat": "15% VAT ([\\d,]+\\.\\d{2}) ብር",
+   "templates": [
+    {
+     "id": "am_p2p_received",
+     "type": "P2P_RECEIVED",
+     "direction": "CREDIT",
+     "regex": "ከ (.+?)\\([\\d*]+\\) ([\\d,]+\\.\\d{2}) ብር .*?ተቀብለዋል",
+     "groups": {
+      "party": 1,
+      "amount": 2
+     },
+     "example": "ከ Samuel Kebede(2519****7070) 80.00 ብር በ 18/02/2026 11:18:10 ተቀብለዋል"
+    },
+    {
+     "id": "am_bank_received",
+     "type": "BANK_RECEIVED",
+     "direction": "CREDIT",
+     "regex": "([\\d,]+\\.\\d{2}) ብር ከ (.+?) ወደ ቴሌብር አካውንትዎ .*?ተላልፏል",
+     "groups": {
+      "amount": 1,
+      "party": 2
+     },
+     "example": "3,000.00 ብር ከ Commercial Bank of Ethiopia ወደ ቴሌብር አካውንትዎ 251911000222 - Hanna Girma Tadesse ተላልፏል"
+    },
+    {
+     "id": "am_p2p_sent",
+     "type": "P2P_SENT",
+     "direction": "DEBIT",
+     "regex": "ወደ (.+?)\\([\\d*]+\\) ([\\d,]+\\.\\d{2}) ብር .*?ልከዋል",
+     "groups": {
+      "party": 1,
+      "amount": 2
+     },
+     "example": "ወደ Hanna Girma(2519****3636) 150.00 ብር በ 12/02/2026 18:40:05 ልከዋል"
+    },
+    {
+     "id": "am_airtime",
+     "type": "AIRTIME",
+     "direction": "DEBIT",
+     "regex": "የ ([\\d,]+\\.\\d{2}) ብር አየር ሰዓት ለ (\\d+) .*?ሞልተዋል",
+     "groups": {
+      "amount": 1,
+      "party": 2
+     },
+     "example": "የ 50.00 ብር አየር ሰዓት ለ 911222333 በ 03/03/2026 07:20:15 ሞልተዋል"
+    },
+    {
+     "id": "am_bill_payment",
+     "type": "BILL_PAYMENT",
+     "direction": "DEBIT",
+     "regex": "ለ (\\d+) ([\\d,]+\\.\\d{2}) ብር የቴሌኮም ቢል ክፍያ .*?ፈፅመዋል",
+     "groups": {
+      "party": 1,
+      "amount": 2
+     },
+     "example": "ለ 00001234567 450.50 ብር የቴሌኮም ቢል ክፍያ በ 08/01/2026 12:54:10 ፈፅመዋል"
+    }
+   ]
+  },
+  {
+   "id": "om",
+   "txId": "Lakkoofsi sochii maallaqaa keessan ([A-Z0-9]{10})",
+   "balance": "Hafteen herregaa amma qabdan Qarshii ([\\d,]+\\.\\d{2})",
+   "fee": "Kaffaltiin tajaajilla\\(VAT 15% dabalatee\\) Qarshii ([\\d,]+\\.\\d{2})",
+   "vat": "(?!)",
+   "templates": [
+    {
+     "id": "om_p2p_received",
+     "type": "P2P_RECEIVED",
+     "direction": "CREDIT",
+     "regex": "(.+?) irraa Qarshii ([\\d,]+\\.\\d{2}) gaafa guyyaa .*?ergamee jira",
+     "groups": {
+      "amount": 2,
+      "party": 1
+     },
+     "example": "Gadisa Tolera irraa Qarshii 120.00 gaafa guyyaa 11/04/2026 16:22:10 isiniif ergamee jira"
+    },
+    {
+     "id": "om_p2p_sent",
+     "type": "P2P_SENT",
+     "direction": "DEBIT",
+     "regex": "Gara (.+?)\\([\\d*]+\\)tti Qarshii ([\\d,]+\\.\\d{2}) gaafa guyyaa .*?ergitanii jirtu",
+     "groups": {
+      "amount": 2,
+      "party": 1
+     },
+     "example": "Gara Lensa Daba(2519****9090)tti Qarshii 200.00 gaafa guyyaa 14/05/2026 09:30:45 ergitanii jirtu"
+    }
+   ]
+  }
+ ],
+ "stripGreeting": "^\\s*(?:Dear|ውድ|Kabajamoo)[^\\n]*\\n"
+}

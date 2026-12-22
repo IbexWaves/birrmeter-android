@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_not_listening_status">Hordofaa hin jiru</string>
+    <string name="common_since_time">%1$s irraa kaasee</string>
+    <string name="common_last7">Guyyoota 7 darban</string>
+    <string name="common_start_session">Yeroo jalqabi</string>
+    <string name="common_received">Fudhatame</string>
+    <string name="common_tx_from">%1$s irraa</string>
+    <string name="common_tx_to">%1$s tti</string>
+    <string name="common_tx_meta">%1$s · Wabii %2$s</string>
+    <string name="common_check_balance">Haftee ilaali</string>
+    <string name="common_done">Xumurame</string>
+    <string name="common_allow_sms_access">Hayyama SMS kenni</string>
+    <string name="common_restricted_title">Qindaa\'inoota daangeffaman hayyami</string>
+    <string name="common_restricted_body">Yoo Android SMS dhorke qofa: Odeeffannoo App bani, mallattoo ⋮ tuqi, achiis Qindaa\'inoota daangeffaman hayyami filadhu.</string>
+    <string name="common_background_title">Duubatti akka hojjetu gochuu</string>
+    <string name="common_background_body">Bilbiloonni tokko tokko baatrii qusachuuf appiiwwan ni dhaabu. BirrMeter akka hojjetu hayyami.</string>
+    <string name="common_open_app_info">Odeeffannoo app bani</string>
+    <string name="common_allow">Hayyami</string>
+    <string name="common_back">Deebi\'i</string>
+    <string name="common_no_sessions_title">Yeroon ammaaf hin jiru</string>
+    <string name="common_no_sessions_body">Yeroowwan xumuraman idaa\'ama isaanii waliin asitti mul\'atu.</string>
+    <string name="common_undo_session_removed">Yeroon balleeffameera</string>
+    <string name="common_undo">Deebisi</string>
+    <plurals name="common_fares">
+        <item quantity="one">taarifa %d</item>
+        <item quantity="other">taarifa %d</item>
+    </plurals>
+    <plurals name="common_sessions">
+        <item quantity="one">yeroo %d</item>
+        <item quantity="other">yeroo %d</item>
+    </plurals>
+    <string name="common_open_transaction">Fuula sochii maallaqaa bani</string>
+    <string name="common_cd_share">Cuunfaa qoodi</string>
+
+    <!-- Home -->
+    <string name="home_listening">Hordofaa jira</string>
+    <string name="home_ready">Qophiidha</string>
+    <string name="home_history">Seenaa</string>
+    <string name="home_settings">Qindaa\'ina</string>
+    <string name="home_err_body">Hanga hayyamni SMS kennamutti kaffaltiiwwan darbuu danda\'u.</string>
+    <string name="home_fix_now">Amma sirreessi</string>
+    <string name="home_last_session">Yeroo dhumaa · %1$s</string>
+    <string name="home_press_start">Taarifa jalqabaa dura Jalqabi tuqi</string>
+    <string name="home_paid_out_count">Kaffalame · %1$d</string>
+    <string name="home_balance_unknown">Hafteen hin beekamu</string>
+    <string name="home_balance_value">Haftee %1$s ETB</string>
+    <string name="home_balance_hidden">Haftee ••••••</string>
+    <string name="home_cd_show_balance">Haftee agarsiisi</string>
+    <string name="home_cd_hide_balance">Haftee dhoksi</string>
+    <string name="home_payments">Kaffaltiiwwan</string>
+    <string name="home_hold_edit">Gulaaluuf kaffaltii dhiibii qabi</string>
+    <string name="home_waiting_first">Kaffaltii jalqabaa eegaa jira</string>
+    <string name="home_hold_finish">Xumuruuf dhiibii qabi</string>
+    <string name="home_cd_sound_on">Sagaleen banaadha</string>
+    <string name="home_cd_sound_off">Sagaleen cufaadha</string>
+    <string name="home_cd_awake_on">Iskiriiniin banaa tura</string>
+    <string name="home_cd_awake_off">Iskiriiniin dhaamuu danda\'a</string>
+    <string name="home_toast_sub">%1$s irraa · amma</string>
+    <string name="home_show">Argisiisi</string>
+    <string name="home_empty_not_saved">Kaffaltiin hin jirreef yeroon hin kuufamne.</string>
+    <string name="home_still_title">Amma iyyuu konkolaachisaa jirtanii?</string>
+    <string name="home_still_body">Yeroon kun erga jalqabee %1$s ta\'eera. Xumuruu yoo irraanfattan amma xumuraa: kaffaltii isa dhumaa irratti xumurama.</string>
+    <string name="home_still_yes">Eeyyee, ammas konkolaachisaan jira</string>
+    <string name="home_still_end">Xumuruuf dhiibii qabi</string>
+
+    <!-- Session screen -->
+    <string name="session_active">Yeroo hojiirra jiru</string>
+    <string name="session_paid_out">Kaffalame</string>
+    <string name="session_hint_select">Bal\'ina ilaaluuf kaffaltii tuqi. Filachuuf dhiibii qabi.</string>
+    <string name="session_selected">%1$d filatameera</string>
+    <string name="session_this_newer">Kana fi haaraa</string>
+    <string name="session_this_older">Kana fi duraanii</string>
+    <string name="session_all">Hunda</string>
+    <string name="session_move_to">Gara… sochoosi</string>
+    <string name="session_split_here">Asitti hiri</string>
+    <string name="session_exclude">Idaa\'ama keessaa baasi</string>
+    <string name="session_include">Dabali</string>
+    <string name="session_remove">Balleessi…</string>
+    <string name="session_merge">Walitti makii…</string>
+    <string name="session_delete_session">Yeroo haqi</string>
+    <string name="session_include_earlier_btn">Kaffaltiiwwan duraanii dabali</string>
+    <string name="session_msg_excluded">Idaa\'ama keessaa baafameera</string>
+    <string name="session_msg_included">Idaa\'ama keessatti dabalameera</string>
+    <string name="session_msg_moved_new">Gara yeroo haaraa sochoofameera</string>
+    <string name="session_msg_moved_active">Gara yeroo hojiirra jiruu sochoofameera</string>
+    <string name="session_msg_moved_to">Gara %1$s sochoofameera</string>
+    <string name="session_msg_split">Yeroon qoodameera</string>
+    <string name="session_msg_merged">Yeroowwan walitti makamaniiru</string>
+    <string name="session_msg_removed">Kaffaltiiwwan balleeffamaniiru</string>
+    <string name="session_msg_none">Kaffaltiin haaraan hin argamne.</string>
+    <string name="session_split_title">Yeroo asitti hiri</string>
+    <string name="session_opt_newer">Kana fi haaraa → yeroo haaraa</string>
+    <string name="session_opt_older">Kana fi duraanii → yeroo haaraa</string>
+    <string name="session_new_session">Yeroo haaraa</string>
+    <string name="session_new_session_sub">Kaffaltiiwwan kana irraa yeroo uumi</string>
+    <string name="session_stays">Kan hafu</string>
+    <string name="session_undo_hint">Idaa\'amni battalumatti haaromfama. Sekondii muraasaaf deebisuu dandeessa.</string>
+    <string name="session_cancel">Dhiisi</string>
+    <string name="session_split">Hiri</string>
+    <string name="session_merge_title">Yeroo kana gara… walitti makii</string>
+    <string name="session_merge_body">Kaffaltiin isaa ni darba, yeroon kunis ni balleeffama. Sekondii muraasaaf deebisuu dandeessa.</string>
+    <string name="session_merge_none">Yeroon xumurame biraa walitti makuuf hin jiru.</string>
+    <string name="session_remove_body">Yeroo kana keessaa ni badu, ergaawwan kee irraas hin deebi\'an. Galmee eegaa idaa\'ama keessaa baasuuf Idaa\'ama keessaa baasi fayyadami.</string>
+    <string name="session_remove_btn">Balleessi</string>
+    <string name="session_earlier_body">Ergaawwan 127 irraa sa\'aatii filatte irraa kaasee ni dabala. Kaffaltiiwwan yeroo biraa keessa jiran bira darbamu.</string>
+    <string name="session_start_today">Jalqaba har\'aa</string>
+    <string name="session_from">%1$s irraa</string>
+    <string name="session_hours_ago">sa\'aatii %1$d dura</string>
+    <string name="session_fewer">Sa\'aatii xiqqaa</string>
+    <string name="session_more">Sa\'aatii dabalataa</string>
+    <plurals name="session_payments_n">
+        <item quantity="one">kaffaltii %d</item>
+        <item quantity="other">kaffaltii %d</item>
+    </plurals>
+    <plurals name="session_move_title">
+        <item quantity="one">Kaffaltii %d gara… sochoosi</item>
+        <item quantity="other">Kaffaltii %d gara… sochoosi</item>
+    </plurals>
+    <plurals name="session_remove_title">
+        <item quantity="one">Kaffaltii %d haa balleeffamu?</item>
+        <item quantity="other">Kaffaltii %d haa balleeffamu?</item>
+    </plurals>
+    <plurals name="session_added_payments">
+        <item quantity="one">Kaffaltiin %d dabalameera</item>
+        <item quantity="other">Kaffaltiin %d dabalameera</item>
+    </plurals>
+    <string name="session_pay_details_title">Bal\'ina kaffaltii</string>
+    <string name="session_pay_amount">Hanga</string>
+    <string name="session_pay_fee">Kaffaltii tajaajilaa</string>
+    <string name="session_pay_vat">VAT</string>
+    <string name="session_pay_total">Waliigala</string>
+    <string name="session_pay_balance">Haftee boodaa</string>
+    <string name="session_pay_time">Yeroo fudhatame</string>
+    <string name="session_pay_ref">Lakkoofsa wabii</string>
+    <string name="session_open_transaction_sub">Fuula telebirr sochii maallaqaa kanaa biraawzarii keessan keessatti bana.</string>
+    <string name="session_share_title">BirrMeter · %1$s</string>
+    <string name="session_share_chooser">Cuunfaa yeroo qoodi</string>
+
+    <!-- Passenger screen -->
+    <string name="passenger_payment_received">Kaffaltiin fudhatameera</string>
+    <string name="passenger_balance_matches">Hafteen ni walsima</string>
+
+    <!-- History -->
+    <string name="history_title">Seenaa</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Qindaa\'ina</string>
+    <string name="settings_sound">Sagalee fi sochii</string>
+    <string name="settings_sound_sub">Kaffaltiin yeroo dhufu sagalee dhageessisa</string>
+    <string name="settings_awake">Iskiriinii banaa eegi</string>
+    <string name="settings_awake_sub">Yeroo appiin banaa ta\'u</string>
+    <string name="settings_hide">Haftee durtiidhaan dhoksi</string>
+    <string name="settings_hide_sub">Tuqaa tokkoon argisiisi</string>
+    <string name="settings_auto">Iskiriinii imalaa bani</string>
+    <string name="settings_auto_sub">Kaffaltii hundaaf ofumaan</string>
+    <string name="settings_theme">Bifa</string>
+    <string name="settings_theme_auto">Ofumaan</string>
+    <string name="settings_theme_dark">Dukkana</string>
+    <string name="settings_theme_light">Ifa</string>
+    <string name="settings_theme_hint">Sa\'aatii guyyaatiin ofumaan jijjiirama</string>
+    <string name="settings_language">Afaan</string>
+    <string name="settings_lang_auto">Ofumaan</string>
+    <string name="settings_about_text">BirrMeter %1$s · appii of danda\'e, kan Ethio telecom hin hojjennee fi isa waliin wal hin qabanne · odeeffannoon keessan bilbila kana irra tura</string>
+    <string name="settings_mask">Gartokkee lakkoofsa wabii dhoksi</string>
+    <string name="settings_mask_sub">Tarree keessatti DAB••••3E4 agarsiisa</string>
+    <string name="settings_update">Haaromsa ilaali</string>
+    <string name="settings_update_sub">Marsariitii BirrMeter biraawzarii keessan keessatti bana</string>
+    <string name="settings_report">Rakkoo gabaasi</string>
+    <string name="settings_report_sub">Unkaa GitHub biraawzarii keessan keessatti bana; wanti ergitan hundaaf mul\'ata.</string>
+    <string name="settings_chime">Sagalee kaffaltii</string>
+    <string name="settings_chime_hint">Sagalee filachuuf tuqi. Qabduun taphachiisaa sagalee osoo hin filatin dhaga\'uuf si dandeessisa.</string>
+    <string name="settings_cd_play_sound">%1$s taphachiisi</string>
+
+    <!-- Payment sounds -->
+    <string name="sound_marimba_bell">Bilbila mariimbaa</string>
+    <string name="sound_bells">Bilbiloota</string>
+    <string name="sound_marimba">Mariimbaa</string>
+    <string name="sound_marimba_high">Mariimbaa ol\'aanaa</string>
+    <string name="sound_shimmer">Calaqqisaa</string>
+    <string name="sound_kalimba">Kaliimbaa</string>
+
+    <!-- First run -->
+    <string name="firstrun_continue_label">Itti fufi</string>
+    <string name="firstrun_sms_title">BirrMeter ergaawwan telebirr kee akka dubbisu hayyami</string>
+    <string name="firstrun_sms_body">Ergaawwan 127 irraa dhufan qofa dubbisa, yeroo hojiirra jirutti kaffaltiiwwan kee walitti ida\'a.</string>
+    <string name="firstrun_assure1_t">Homtuu bilbila kee keessaa hin ba\'u.</string>
+    <string name="firstrun_assure1_b">BirrMeter intarneetii hin qunnamu.</string>
+    <string name="firstrun_assure2_t">Maqaaleen fi lakkoofsonni asuma turu.</string>
+    <string name="firstrun_assure2_b">Akkaawuntiin hin jiru, hordoffiin hin jiru.</string>
+    <string name="firstrun_assure3_t">Madda banaa.</string>
+    <string name="firstrun_assure3_b">Namni kamiyyuu koodii ilaaluu danda\'a.</string>
+    <string name="firstrun_not_now">Amma miti</string>
+    <string name="firstrun_keep_running_title">BirrMeter akka hojjetu godhi</string>
+    <string name="firstrun_keep_running_body">Bilbiloonni tokko tokko appiiwwan ni dhorku ykn ni dhaabu. Sakatta\'iinsonni kun kaffaltiin tokkollee akka hin dabarre mirkaneessu.</string>
+    <string name="firstrun_finish_setup">Qophii xumuri</string>
+
+    <!-- Setup -->
+    <string name="setup_listening_check">Sakatta\'iinsa hordoffii</string>
+    <string name="setup_two_steps">Tarkaanfiin lama ammallee barbaachisa.</string>
+    <string name="setup_step_n">%1$d. %2$s</string>
+    <string name="setup_step1_title">Ergaawwan telebirr dubbisuu</string>
+    <string name="setup_step1_desc">Kaffaltiiwwan 127 irraa dhufan ilaaluuf hayyama SMS.</string>
+    <string name="setup_allowed">Hayyamameera</string>
+    <string name="setup_needs_action">Tarkaanfii barbaada</string>
+    <string name="setup_check_again">Deebi\'ee ilaali</string>
+</resources>
